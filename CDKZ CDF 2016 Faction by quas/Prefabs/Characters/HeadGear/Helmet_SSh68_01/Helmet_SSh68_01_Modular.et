@@ -1,0 +1,44 @@
+GameEntity : "{8A2B2A544F3ED831}Prefabs/Characters/HeadGear/Helmet_PASGT_01/Helmet_PASGT_01_base.et" {
+ ID "50D485E1435D6C72"
+ components {
+  InventoryItemComponent "{5244E4431E28A759}" {
+   Enabled 0
+   Attributes SCR_ItemAttributeCollection "{6B12DAD68D745251}" {
+    ItemDisplayName UIInfo "{6B12DAD68D745225}" {
+     Name "#AR-Headgear_Helmet_SSh68_Name"
+     Description "#AR-Headgear_Helmet_SSh68_Description"
+    }
+   }
+  }
+  MeshObject "{5112706CD4157AE0}" {
+   Object "{04AACF77244EFBF2}Assets/Characters/HeadGear/Helmet_SSh68/Helmet_SSh68_01.xob"
+  }
+  RHS_ClothNodeStorageComponent "{5DB13C5777E6E695}" {
+   Enabled 1
+   Attributes SCR_ItemAttributeCollection "{5DB13C5760610D64}" {
+    ItemDisplayName UIInfo "{5DB13C575E2AFE37}" {
+     Name "#AR-Headgear_Helmet_SSh68_Name"
+     Description "#AR-Headgear_Helmet_SSh68_Description"
+    }
+   }
+  }
+  SCR_ItemOutfitFactionComponent "{618AD7BB075F1045}" {
+   m_OutfitDataHolder SCR_OutfitFactionDataHolder "{61A8D96650B5696D}" {
+    m_aOutfitFactionData {
+     SCR_OutfitFactionData "{61A8D96650441EDE}" {
+      m_AffiliatedFactionKey "USSR"
+     }
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5112706CD4157AF8}" {
+   Slots {
+    RHS_LoadoutSlotInfo Masks {
+     Prefab "{C6852446EF09E9BF}Prefabs/Characters/HeadGear/Balaclavas/Balaclava_ThreeHole/Balaclava_ThreeHole_Green.et"
+    }
+   }
+   WornModel "{04AACF77244EFBF2}Assets/Characters/HeadGear/Helmet_SSh68/Helmet_SSh68_01.xob"
+   ItemModel "{0E012C367F2FF2F4}Assets/Characters/HeadGear/Helmet_SSh68/Helmet_SSh68_01_item.xob"
+  }
+ }
+}

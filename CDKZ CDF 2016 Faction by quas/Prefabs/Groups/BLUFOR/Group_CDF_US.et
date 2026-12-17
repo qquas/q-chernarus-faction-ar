@@ -1,0 +1,19 @@
+SCR_AIGroup : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_CDF.et" {
+ ID "0000000000000001"
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation ""
+  }
+  SCR_EditableGroupComponent "{50D291F6C83FA532}" {
+   m_UIInfo SCR_EditableGroupUIInfo "{5298E609432D192D}" {
+    m_sFaction "CDF"
+    m_aAuthoredLabels {
+     ENTITYTYPE_GROUP FACTION_CDF
+    }
+   }
+  }
+ }
+ m_aUnitPrefabSlots {
+  "{7F12A45AC26D22F4}Prefabs/Characters/Factions/BLUFOR/US_Ranger/Character_US_SL.et" "{629CE8DBB5EE7FEA}Prefabs/Characters/Factions/BLUFOR/US_Ranger/Character_US_SeniorRiffleman.et" "{A279FDE6A715EA36}Prefabs/Characters/Factions/BLUFOR/US_Ranger/Character_US_MachineGunner.et" "{0EBF5AD9AD46B38E}Prefabs/Characters/Factions/BLUFOR/US_Ranger/Character_US_AssistantMachineGunner.et" "{7112E216DA722DE0}Prefabs/Characters/Factions/BLUFOR/US_Ranger/Character_US_AntiTank.et" "{272CB84F6D673470}Prefabs/Characters/Factions/BLUFOR/US_Ranger/Character_US_AssistantAntiTank.et" "{63CB3B61DA1C8E15}Prefabs/Characters/Factions/BLUFOR/US_Ranger/Character_US_Riffleman.et" "{EF84902AC4B5EDD3}Prefabs/Characters/Factions/BLUFOR/US_Ranger/Character_US_Sniper.et"
+ }
+}

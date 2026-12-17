@@ -1,0 +1,34 @@
+GenericEntity : "{72CB2E60F28C035F}Prefabs/Weapons/Rifles/AK74M/Rifle_AK74M_b10m_b19n_b33_b9m_pt1_rk3.et" {
+ ID "CFBAA4B725411E45"
+ components {
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    AttachmentSlotComponent "{51F6738D2EC74BE1}" {
+     AttachmentSlot InventoryStorageSlot underbarrel {
+      PivotID "barrel_muzzle"
+      Prefab "{11D838FCDDF91842}Prefabs/Weapons/Attachments/Muzzle/545x39/Suppressors/PBS4/Suppressor_PBS4.et"
+     }
+    }
+    AttachmentSlotComponent "{5A7332ECF23FF6A5}" {
+     AttachmentSlot InventoryStorageSlot optics {
+      PivotID "w_trigger"
+     }
+    }
+    AttachmentSlotComponent "{60D68A0BD28AD61C}" {
+     AttachmentSlot RHS_SlidingInventoryStorageSlot "{60D68A0BCCA20F51}" {
+     }
+    }
+    AttachmentSlotComponent "{664E543EE53B566A}" {
+     AttachmentSlot RHS_SlidingInventoryStorageSlot B9MRail {
+      Prefab ""
+     }
+    }
+    AttachmentSlotComponent "{66755D64573F36EE}" {
+     AttachmentSlot InventoryStorageSlot ForwardGrip {
+      Prefab "{189478CDEE2ACD58}Prefabs/Weapons/Attachments/Grips/Grip_Zenit_RK_Vertical/RHS_RK2.et"
+     }
+    }
+   }
+  }
+ }
+}

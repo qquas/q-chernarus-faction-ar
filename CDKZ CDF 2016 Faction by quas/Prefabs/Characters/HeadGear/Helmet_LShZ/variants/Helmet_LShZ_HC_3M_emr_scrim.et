@@ -1,0 +1,21 @@
+GameEntity : "{39B0FB281A8CA301}Prefabs/Characters/HeadGear/Helmet_LShZ/Helmet_LShZ_HC_3M_emr.et" {
+ ID "50D485E1435D6C72"
+ components {
+  BaseLoadoutClothComponent "{5112706CD4157AF8}" {
+   Slots {
+    RHS_LoadoutSlotInfo Goggles {
+     Prefab "{E2AEE09BA445A688}Prefabs/Characters/Eyewear/npp_kondor/Eyewear_npp_kondor.et"
+    }
+    RHS_LoadoutSlotInfo MeshCover {
+     Enabled 1
+     Prefab "{0A5E12D33ACA8BF1}Prefabs/Characters/HeadGear/Helm/BTSH6Sapsan/Module/Cover/Scrim_Maple_Oliva.et"
+    }
+    RHS_LoadoutSlotInfo Masks {
+     Prefab "{40ED520CE1154848}Prefabs/Characters/HeadGear/Balaclavas/LShZ_Balaclava/Balaclava_LShZ_black.et"
+    }
+    RHS_LoadoutSlotInfo TopVelcro {
+    }
+   }
+  }
+ }
+}

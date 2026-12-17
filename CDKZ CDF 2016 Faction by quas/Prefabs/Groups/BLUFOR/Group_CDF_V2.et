@@ -1,0 +1,19 @@
+SCR_AIGroup : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_CDF.et" {
+ ID "0000000000000001"
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation ""
+  }
+  SCR_EditableGroupComponent "{50D291F6C83FA532}" {
+   m_UIInfo SCR_EditableGroupUIInfo "{5298E609432D192D}" {
+    m_sFaction "CDF"
+    m_aAuthoredLabels {
+     ENTITYTYPE_GROUP FACTION_CDF
+    }
+   }
+  }
+ }
+ m_aUnitPrefabSlots {
+  "{CFCEA25D75E8250B}Prefabs/Characters/Factions/BLUFOR/CDF/Character_CDF_SL.et" "{4BFA75A11746D308}Prefabs/Characters/Factions/BLUFOR/CDF/Character_CDF_SeniorRiffleman.et" "{A4752ADA4FE74941}Prefabs/Characters/Factions/BLUFOR/CDF/Character_CDF_MachineGunner.et" "{C389AFB60F343359}Prefabs/Characters/Factions/BLUFOR/CDF/Character_CDF_AssistantMachineGunner.et" "{36414A15DF3AE252}Prefabs/Characters/Factions/BLUFOR/CDF/Character_CDF_AntiTank.et" "{314F003B797EDCF6}Prefabs/Characters/Factions/BLUFOR/CDF/Character_CDF_AssistantAntiTank.et" "{126797B159318DF8}Prefabs/Characters/Factions/BLUFOR/CDF/Character_CDF_Sniper.et"
+ }
+}

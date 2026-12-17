@@ -1,0 +1,85 @@
+GameProject {
+ ID "ChDKZCDFFactionbyquas"
+ GUID "6B1137DB6188B722"
+ TITLE "ChDKZ CDF Faction by quas"
+ Dependencies {
+  "61FB0DFAF8EA5CCA" "5F396C4F713595DB" "62E76AB6CC8DFD39" "6912F9D48E9C8422" "595F2BF2F44836FB" "BADC0DEDABBEDA5E" "1337C0DE5DABBEEF" "62FC8BC4BE199C1A" "647CB046E0EDE0D9" "58D0FB3206B6F859" "6152CB0BD0684837" "66D847C1120E4817" "652CFAA0BB9EFE74" "DEADC0DE00000000" "DEADC0DE00000004" "DEADC0DE00000001"
+ }
+ Configurations {
+  GameProjectConfig PC {
+   WidgetManagerSettings WidgetManagerSettings "{AC4BE58770485E02}" {
+    StringTables {
+     StringTableDefinition "{6B1CD66C6D2D119C}" {
+      StringTableSource "{ED5647F77142F868}Language/q_localization.st"
+      Languages {
+       LanguageDefinition "{6B1CD66C52B2A9B1}" {
+        Code "cs_cz"
+        StringTableRuntime "{C4D33A346EFDBA43}Language/q_localization.cs_cz.conf"
+       }
+       LanguageDefinition "{6B1CD66C52B2A94E}" {
+        Code "de_de"
+        StringTableRuntime "{11AD20077D5EAB63}Language/q_localization.de_de.conf"
+       }
+       LanguageDefinition "{6B1CD66C52B2A953}" {
+        Code "en_us"
+        StringTableRuntime "{4F5DAA4C17ADAE62}Language/q_localization.en_us.conf"
+       }
+       LanguageDefinition "{6B1CD66C52B2A93A}" {
+        Code "es_es"
+        StringTableRuntime "{8A11E7C5F9AFC57D}Language/q_localization.es_es.conf"
+       }
+       LanguageDefinition "{6B1CD66C52B2A90F}" {
+        Code "fr_fr"
+        StringTableRuntime "{31B912F21F2C267F}Language/q_localization.fr_fr.conf"
+       }
+       LanguageDefinition "{6B1CD66C52B2A917}" {
+        Code "it_it"
+        StringTableRuntime "{B1A59DC6B20EA586}Language/q_localization.it_it.conf"
+       }
+       LanguageDefinition "{6B1CD66C52B2A8E5}" {
+        Code "ja_jp"
+        StringTableRuntime "{A1BE20548C7F952D}Language/q_localization.ja_jp.conf"
+       }
+       LanguageDefinition "{6B1CD66C52B2A8CF}" {
+        Code "ko_kr"
+        StringTableRuntime "{010008F81F529612}Language/q_localization.ko_kr.conf"
+       }
+       LanguageDefinition "{6B1CD66C52B2A8D2}" {
+        Code "pl_pl"
+        StringTableRuntime "{5D71AE02A1BD0A6E}Language/q_localization.pl_pl.conf"
+       }
+       LanguageDefinition "{6B1CD66C52B2A8A0}" {
+        Code "pt_br"
+        StringTableRuntime "{880634CE9A43C0D4}Language/q_localization.pt_br.conf"
+       }
+       LanguageDefinition "{6B1CD66C52B2A88A}" {
+        Code "ru_ru"
+        StringTableRuntime "{DD472066073AA5A2}Language/q_localization.ru_ru.conf"
+       }
+       LanguageDefinition "{6B1CD66C52B2A890}" {
+        Code "uk_ua"
+        StringTableRuntime "{571F75906B141BF7}Language/q_localization.uk_ua.conf"
+       }
+       LanguageDefinition "{6B1CD66C52B2A824}" {
+        Code "zh_cn"
+        StringTableRuntime "{8DAF1BAD52B4CBEA}Language/q_localization.zh_cn.conf"
+       }
+      }
+     }
+    }
+   }
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+  GameProjectConfig Xbox {
+  }
+ }
+}

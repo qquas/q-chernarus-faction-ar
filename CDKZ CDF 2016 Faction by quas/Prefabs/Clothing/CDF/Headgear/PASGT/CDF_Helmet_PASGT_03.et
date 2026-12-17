@@ -1,0 +1,24 @@
+GameEntity : "{FE5C49069C2499D9}Prefabs/Characters/HeadGear/Helmet_PASGT_01/Helmet_PASGT_01_cover.et" {
+ ID "50D49DC5BC0CD17E"
+ components {
+  InventoryItemComponent "{5244E4431E28A759}" {
+   Attributes SCR_ItemAttributeCollection "{6B1CD664D3B6A3C7}" {
+    ItemDisplayName UIInfo "{6B1CD664D3B6A3D7}" {
+     Name "#AR-Headgear_Helmet_PASGT_Scrim_Name"
+    }
+   }
+  }
+  MeshObject "{5112706CD4157AE0}" {
+   Object "{FAF1C9480CEC12E1}Assets/Characters/HeadGear/Helmet_PASGT/Helmet_PASGT_01_scrim_Item.xob"
+  }
+  BaseLoadoutClothComponent "{5112706CD4157AF8}" {
+   Slots {
+    RHS_LoadoutSlotInfo Masks {
+     Prefab "{C07A52D13353AB2F}Prefabs/Characters/HeadGear/Baff/Baff_AU.et"
+    }
+   }
+   WornModel "{B0B3B1B215B1C102}Prefabs/Clothing/CDF/Headgear/PASGT/data/CDF_PASGT_03_wear.et"
+   ItemModel "{5E46C666E3F21B75}Prefabs/Clothing/CDF/Headgear/PASGT/data/CDF_PASGT_03_item.et"
+  }
+ }
+}

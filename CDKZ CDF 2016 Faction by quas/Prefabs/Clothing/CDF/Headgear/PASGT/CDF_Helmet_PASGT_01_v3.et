@@ -1,0 +1,17 @@
+GameEntity : "{8A2B2A544F3ED831}Prefabs/Characters/HeadGear/Helmet_PASGT_01/Helmet_PASGT_01_base.et" {
+ ID "50D485E1435D6C72"
+ components {
+  MeshObject "{5112706CD4157AE0}" {
+   Object "{6298E440DEE27B19}Assets/Characters/HeadGear/Helmet_PASGT/Helmet_PASGT_01_cover_item.xob"
+  }
+  BaseLoadoutClothComponent "{5112706CD4157AF8}" {
+   Slots {
+    RHS_LoadoutSlotInfo Masks {
+     Prefab "{BADB7C8F7B9AF1F4}Prefabs/Characters/HeadGear/Balaclavas/LShZ_Balaclava/Balaclava_LShZ_MCBlk.et"
+    }
+   }
+   WornModel "{2DBF622E606D803A}Prefabs/Clothing/CDF/Headgear/PASGT/data/CDF_PASGT_01_v3_wear.et"
+   ItemModel "{55AD41E93557EE19}Prefabs/Clothing/CDF/Headgear/PASGT/data/CDF_PASGT_01_item.et"
+  }
+ }
+}

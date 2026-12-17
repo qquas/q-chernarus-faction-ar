@@ -1,0 +1,18 @@
+GameEntity : "{BFCE7FE311985683}Prefabs/Characters/HeadGear/Helmet_SSh68_01/Helmet_SSh68_01_base.et" {
+ ID "50D4E2187B1C4408"
+ components {
+  SCR_HeadgearInventoryItemComponent "{5244E4431E28A759}" {
+   Attributes SCR_ItemAttributeCollection "{5244E4431DA56D64}" {
+    ItemPhysAttributes ItemPhysicalAttributes "{52C8D60148D60362}" {
+     SizeSetupStrategy Manual
+     ItemDimensions 20 20 20
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{52D2D35767351900}" {
+     }
+    }
+   }
+  }
+ }
+ coords 1304.05 51.001 1329.829
+}

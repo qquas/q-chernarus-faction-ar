@@ -1,0 +1,6 @@
+SCR_AIGroup : "{8DE0C0830FE0C33D}Prefabs/Groups/OPFOR/Group_CHDKZ.et" {
+ ID "0000000000000001"
+ m_aUnitPrefabSlots {
+  "{E07C00115C60CA20}Prefabs/Characters/Factions/OPFOR/CHDKZ/Character_CHDKZ_SL.et" "{CBDF3447DD700058}Prefabs/Characters/Factions/OPFOR/CHDKZ/Character_CHDKZ_SeniorRiffleman.et" "{EACD6A8620655FEB}Prefabs/Characters/Factions/OPFOR/CHDKZ/Character_CHDKZ_MachineGunner.et" "{2675EC03C673AE88}Prefabs/Characters/Factions/OPFOR/CHDKZ/Character_CHDKZ_AssistantMachineGunner.et" "{555C98CF176D7653}Prefabs/Characters/Factions/OPFOR/CHDKZ/Character_CHDKZ_AT.et" "{516B75009EEC2AB5}Prefabs/Characters/Factions/OPFOR/CHDKZ/Character_CHDKZ_AssistantAT.et" "{C051A110B382A3A4}Prefabs/Characters/Factions/OPFOR/CHDKZ/Character_CHDKZ_Riffleman.et"
+ }
+}

@@ -1,0 +1,6 @@
+SCR_AIGroup : "{8DE0C0830FE0C33D}Prefabs/Groups/OPFOR/Group_CHDKZ.et" {
+ ID "0000000000000001"
+ m_aUnitPrefabSlots {
+  "{4FD5E6BA020470D0}Prefabs/Characters/Factions/OPFOR/RUS/Character_SSORUS_Commander.et" "{0DC51F796F6D6648}Prefabs/Characters/Factions/OPFOR/RUS/Character_SSORUS_SeniorRiffleman.et" "{FE2F17D81D3462EC}Prefabs/Characters/Factions/OPFOR/RUS/Character_SSORUS_MachineGunner.et" "{525F7080EC53FDED}Prefabs/Characters/Factions/OPFOR/RUS/Character_SSORUS_AT.et" "{6668044722188CE6}Prefabs/Characters/Factions/OPFOR/RUS/Character_SSORUS_Riffleman.et" "{6668044722188CE6}Prefabs/Characters/Factions/OPFOR/RUS/Character_SSORUS_Riffleman.et" "{E30DD540FD79BBD3}Prefabs/Characters/Factions/OPFOR/RUS/Character_SSORUS_Sniper.et"
+ }
+}
